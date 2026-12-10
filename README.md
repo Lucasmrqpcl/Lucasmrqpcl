@@ -1,44 +1,15 @@
-<section align="center">
-  <h1>Lucas Marques</h1>
-  <img src="bac.jpg" alt="Banner Lucas Marques" width="100%">
-</section>
+# Lucas Marques
 
-<section align="center">
-  <h3>🚀 Full Stack Developer | Especialista em Dados | Cyber Security</h3>
-    
-  [![My Skills](https://skillicons.dev/icons?i=py,js,cs,mysql,postgres,mongodb,sqlite,kali,linux,github,vscode)](https://skillicons.dev)
+🚀 Full Stack Developer | Data Specialist | Cybersecurity
 
-  <hr>
-</section>
+## About me
 
-<section>
-  <h3>Sobre mim:</h3>
-  <p>
-  Técnico em Desenvolvimento de Sistemas pelo SENAI e atualmente graduando em Ciência da Computação pela UFBRA. Meu foco é criar soluções eficientes que unem o desenvolvimento Full Stack à inteligência de dados.
+Systems Development Technician trained at SENAI and currently pursuing a Bachelor's degree in Computer Science at UFBRA. My focus is creating efficient solutions that combine full-stack development with data intelligence.
 
-Tenho uma sólida base em arquitetura de bancos de dados e infraestrutura, aplicando projetos práticos que transformam dados brutos em insights através de tecnologia e análise científica. Além disso, possuo forte foco em Segurança de Dados, garantindo a integridade, proteção e governança das informações em todo o ciclo de desenvolvimento.
+I have a solid foundation in database architecture and infrastructure, applying practical projects that transform raw data into insights through technology and scientific analysis. I also have a strong focus on data security, ensuring the integrity, protection, and governance of information throughout the development lifecycle.
 
-Busco constantemente integrar o rigor acadêmico da Ciência da Computação com a agilidade técnica do mercado, visando construir sistemas seguros, escaláveis e inteligentes.
-  </p>
-  <hr>
-</section>
+I continuously seek to combine the academic rigor of Computer Science with the technical agility of the market, aiming to build secure, scalable, and intelligent systems.
 
-<section>
-  <h3>Minha Stack de Dados & Segurança:</h3>
+## My Data & Security Stack
 
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
-  <img src="https://img.shields.io/badge/Data_Security-000000?style=for-the-badge&logo=shippable&logoColor=white">
-  <img src="https://img.shields.io/badge/Cyber_Defense-E20000?style=for-the-badge&logo=fortinet&logoColor=white">
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white">
-  <img src="https://img.shields.io/badge/MongoDB-4ea94b?style=for-the-badge&logo=mongodb&logoColor=white">
-
-  <hr>
-</section>
-
-<section align="center">
-  <h3>📫Linkedin</h3>
-  <a href="https://www.linkedin.com/in/lucas-marques-794339251/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-</section>
+📫 [LinkedIn](https://www.linkedin.com/in/lucas-marques-794339251/)
